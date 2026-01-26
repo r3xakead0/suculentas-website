@@ -1,0 +1,37 @@
+[
+  { "id": "ech-01", "name": "Echeveria Roseta", "type": "facil", "img": "assets/echeveria.svg", "description": "Compacta y amigable para empezar. Luz brillante filtrada y riego moderado." },
+  { "id": "ech-02", "name": "Echeveria Azul", "type": "facil", "img": "assets/echeveria.svg", "description": "Tonos azulados y bordes rosados al sol suave. Ideal para maceta de barro." },
+  { "id": "ech-03", "name": "Echeveria Elegans", "type": "facil", "img": "assets/echeveria.svg", "description": "Roseta apretada, se multiplica por hijuelos. Poca agua en invierno." },
+  { "id": "ech-04", "name": "Echeveria Perle", "type": "flor", "img": "assets/echeveria.svg", "description": "Hojas nacaradas y varas florales rosas. Le gusta el sol de la mañana." },
+  { "id": "ech-05", "name": "Echeveria Black Prince", "type": "coleccion", "img": "assets/echeveria.svg", "description": "Tonos oscuros y textura mate. Riego espaciado y buen drenaje." },
+
+  { "id": "haw-01", "name": "Haworthia Zebra", "type": "mini", "img": "assets/haworthia.svg", "description": "Perfecta para interior luminoso. Muy resistente y de crecimiento lento." },
+  { "id": "haw-02", "name": "Haworthia Coarctata", "type": "mini", "img": "assets/haworthia.svg", "description": "Columnar y compacta, luce bien en macetas angostas." },
+  { "id": "haw-03", "name": "Haworthia Truncata", "type": "coleccion", "img": "assets/haworthia.svg", "description": "Hojas planas que parecen cristal. Riego muy medido." },
+  { "id": "haw-04", "name": "Haworthia Retusa", "type": "mini", "img": "assets/haworthia.svg", "description": "Ventanas transparentes que dejan pasar luz. Prefiere semisombra." },
+  { "id": "haw-05", "name": "Haworthia Cuspidata", "type": "mini", "img": "assets/haworthia.svg", "description": "Formas triangulares y verdes brillantes. Tolera interior ventilado." },
+
+  { "id": "lit-01", "name": "Lithops Piedras Vivas", "type": "coleccion", "img": "assets/lithops.svg", "description": "Imita piedras. Riego mínimo y luz brillante filtrada." },
+  { "id": "lit-02", "name": "Lithops Mix", "type": "coleccion", "img": "assets/lithops.svg", "description": "Colores variados por temporada. Guía de riego incluida." },
+  { "id": "lit-03", "name": "Lithops Karasmontana", "type": "coleccion", "img": "assets/lithops.svg", "description": "Textura moteada. Solo agua en su época de crecimiento." },
+  { "id": "lit-04", "name": "Lithops Julii", "type": "coleccion", "img": "assets/lithops.svg", "description": "Diseños finos y flor blanca. Ideal para mesa de sol suave." },
+  { "id": "lit-05", "name": "Lithops Aucampiae", "type": "coleccion", "img": "assets/lithops.svg", "description": "Tonos rojizos y flor amarilla. Sustrato súper drenante." },
+
+  { "id": "sed-01", "name": "Sedum Manto Verde", "type": "facil", "img": "assets/sedum.svg", "description": "Cubre macetas y arreglos. Crece rápido con sol suave." },
+  { "id": "sed-02", "name": "Sedum Rubrotinctum", "type": "facil", "img": "assets/sedum.svg", "description": "Conocido como 'guatita de oso'. Se enrojece con el sol." },
+  { "id": "sed-03", "name": "Sedum Treleasei", "type": "facil", "img": "assets/sedum.svg", "description": "Hojas glaucas y compactas. Muy noble para principiantes." },
+  { "id": "sed-04", "name": "Sedum Adolphii", "type": "facil", "img": "assets/sedum.svg", "description": "Puntas doradas. Ideal para maceta colgante." },
+  { "id": "sed-05", "name": "Sedum Burrito", "type": "mini", "img": "assets/sedum.svg", "description": "Colitas colgantes. Le gusta luz brillante sin sol duro." },
+
+  { "id": "ana-01", "name": "Anacampseros Sunrise", "type": "flor", "img": "assets/agsanacampseros.svg", "description": "Colores fucsias y verdes. Florece con buen sol y descanso hídrico." },
+  { "id": "ana-02", "name": "Anacampseros Rufescens", "type": "flor", "img": "assets/agsanacampseros.svg", "description": "Tapete morado y flores rosadas. Perfecta para maceta chata." },
+  { "id": "ana-03", "name": "Anacampseros Telephiastrum", "type": "coleccion", "img": "assets/agsanacampseros.svg", "description": "Cojín multicolor. Requiere buena ventilación." },
+  { "id": "ana-04", "name": "Anacampseros Papyracea", "type": "coleccion", "img": "assets/agsanacampseros.svg", "description": "Hojas plateadas como papel. Riego muy ligero." },
+  { "id": "ana-05", "name": "Anacampseros Alstonii", "type": "coleccion", "img": "assets/agsanacampseros.svg", "description": "Suculenta pequeña con raíz gruesa. Ideal para bonsái suculento." },
+
+  { "id": "mix-01", "name": "Mix Sorpresa Mini", "type": "mini", "img": "assets/sedum.svg", "description": "Selección curada de minis para regalo. Incluye guía rápida." },
+  { "id": "mix-02", "name": "Mix Principiante", "type": "facil", "img": "assets/echeveria.svg", "description": "6 suculentas fáciles con instrucciones paso a paso." },
+  { "id": "mix-03", "name": "Mix Colgantes", "type": "mini", "img": "assets/sedum.svg", "description": "Sedums y crassulas para colgar. Riego ligero y luz tamizada." },
+  { "id": "mix-04", "name": "Mix Floración", "type": "flor", "img": "assets/echeveria.svg", "description": "Variedades que florecen en temporada. Te avisamos cuidados previos." },
+  { "id": "mix-05", "name": "Mix Coleccionista", "type": "coleccion", "img": "assets/lithops.svg", "description": "Piezas raras y lentas. Incluye tips de sustrato y sombra." }
+]

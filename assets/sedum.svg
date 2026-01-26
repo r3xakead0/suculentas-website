@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1">
+    <stop offset="0" stop-color="#f3fffb"/>
+    <stop offset="1" stop-color="#fff7f1"/>
+  </linearGradient>
+  <radialGradient id="g" cx="50%" cy="45%" r="60%">
+    <stop offset="0" stop-color="#d8ffe0"/>
+    <stop offset="1" stop-color="#43a96d"/>
+  </radialGradient>
+</defs>
+<rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+<g transform="translate(600,450)" fill="url(#g)" stroke="#2f7a55" stroke-width="10">
+  <circle r="70" cx="-240" cy="-60"/>
+  <circle r="82" cx="-120" cy="-140"/>
+  <circle r="95" cx="0" cy="-170"/>
+  <circle r="82" cx="120" cy="-140"/>
+  <circle r="70" cx="240" cy="-60"/>
+  <circle r="95" cx="-170" cy="10"/>
+  <circle r="110" cx="0" cy="10"/>
+  <circle r="95" cx="170" cy="10"/>
+  <circle r="82" cx="-120" cy="150"/>
+  <circle r="95" cx="0" cy="170"/>
+  <circle r="82" cx="120" cy="150"/>
+</g>
+<text x="48" y="92" font-family="Inter,system-ui,Arial" font-size="42" fill="#2f6b4c" opacity="0.9">Sedum</text>
+</svg>

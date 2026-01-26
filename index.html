@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suculentas de Oshin | Santa Cruz de la Sierra</title>
+  <meta name="description" content="Crianza y venta de suculentas en Santa Cruz de la Sierra, Bolivia. Elige una suculenta y pide por WhatsApp." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://suculentas-oshin.pages.dev/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:title" content="Suculentas de Oshin | Santa Cruz de la Sierra" />
+  <meta property="og:description" content="Catálogo curado de suculentas listas para tu colección, con pedidos fáciles por WhatsApp." />
+  <meta property="og:url" content="https://suculentas-oshin.pages.dev/" />
+  <meta property="og:image" content="https://suculentasoshin.com/assets/echeveria.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Suculentas de Oshin | Santa Cruz de la Sierra" />
+  <meta name="twitter:description" content="Catálogo curado de suculentas listas para tu colección, con pedidos fáciles por WhatsApp." />
+  <meta name="twitter:image" content="https://suculentas-oshin.pages.dev/assets/echeveria.svg" />
+  <meta name="theme-color" content="#ff5fa8" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GardenStore",
+    "name": "Suculentas de Oshin",
+    "description": "Crianza y venta de suculentas con pedidos por WhatsApp en Santa Cruz de la Sierra, Bolivia.",
+    "image": "https://suculentasoshin.com/assets/echeveria.svg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santa Cruz de la Sierra",
+      "addressCountry": "BO"
+    },
+    "areaServed": "Santa Cruz de la Sierra, Bolivia",
+    "url": "https://suculentasoshin.com/",
+    "sameAs": []
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand__mark" aria-hidden="true">🌿</span>
+        <span class="brand__text">
+          <strong>Suculentas de Oshin</strong>
+          <small>Santa Cruz de la Sierra, Bolivia</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como">¿Cómo comprar?</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="menuBtn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav" hidden>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como">¿Cómo comprar?</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Crianza y venta de suculentas <span class="accent">bonitas y sanas</span>.</h1>
+          <p>
+            Colección, regalos y plantas para principiantes.
+            Elige una suculenta del catálogo y envíanos tu pedido por WhatsApp.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn--ghost" href="#contacto">Hablar por WhatsApp</a>
+          </div>
+
+          <div class="badges" aria-label="Beneficios">
+            <span class="badge">🌱 Criadas con amor</span>
+            <span class="badge">🪴 Enraizadas</span>
+            <span class="badge">🚚 Entregas en SCZ</span>
+          </div>
+        </div>
+
+        <div class="hero__card" aria-label="Tarjeta destacada">
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section__head">
+          <h2>Catálogo</h2>
+          <p>Elegí tu favorita y tocá <strong>“Pedir por WhatsApp”</strong>.</p>
+        </div>
+
+        <div class="toolbar" role="group" aria-label="Filtros de catálogo">
+          <label class="field">
+            <span>Buscar</span>
+            <input id="searchInput" type="search" placeholder="Ej: echeveria, lithops…" />
+          </label>
+
+          <label class="field">
+            <span>Tipo</span>
+            <select id="typeSelect">
+              <option value="all">Todas</option>
+              <option value="coleccion">Colección</option>
+              <option value="facil">Fáciles</option>
+              <option value="mini">Mini</option>
+              <option value="flor">Floración</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grid" id="cards"></div>
+        <div class="pagination" id="pagination" aria-label="Paginación del catálogo">
+          <button class="pageBtn" data-page="first" aria-label="Primera página">« Primero</button>
+          <button class="pageBtn" data-page="prev" aria-label="Página anterior">‹ Anterior</button>
+          <span class="pageStatus" id="pageStatus" aria-live="polite"></span>
+          <button class="pageBtn" data-page="next" aria-label="Página siguiente">Siguiente ›</button>
+          <button class="pageBtn" data-page="last" aria-label="Última página">Último »</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="como">
+      <div class="container how">
+        <div>
+          <h2>¿Cómo comprar?</h2>
+          <ol class="steps">
+            <li><strong>Elegí</strong> una suculenta del catálogo.</li>
+            <li><strong>Tocá</strong> “Pedir por WhatsApp”.</li>
+            <li><strong>Enviá</strong> el mensaje (ya viene listo).</li>
+            <li><strong>Coordinamos</strong> entrega en toda Bolivia.</li>
+          </ol>
+        </div>
+
+        <div class="infoCard">
+          <h3>Tip rápido 🌞</h3>
+          <p>
+            En Santa Cruz suele hacer calor: te ayudamos a elegir sustrato, riego y sombra
+            según tu espacio (balcón, patio o vivero).
+          </p>
+          <p class="muted">
+            *Fotos ilustrativas (podés reemplazarlas por tus fotos reales en la carpeta <code>assets/</code>).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container contact">
+        <div>
+          <h2>Contacto</h2>
+          <p class="muted">
+            Tocá el botón para abrir WhatsApp. Si querés, cambiá el número en <code>app.js</code>.
+          </p>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary" id="whatsGeneral" href="#" rel="noopener">WhatsApp</a>
+            <a class="btn btn--ghost" href="#catalogo">Ver catálogo</a>
+          </div>
+
+          <div class="contact__meta">
+            <div class="metaItem"><span>📍</span> Santa Cruz de la Sierra, Bolivia</div>
+            <div class="metaItem"><span>⏰</span> Lun–Sáb (coordinar por WhatsApp)</div>
+            <div class="metaItem"><span>💚</span> Envíos: consulta disponibilidad</div>
+          </div>
+        </div>
+
+        <form class="miniForm" id="miniForm">
+          <h3>Mensaje rápido</h3>
+          <label>
+            Tu nombre
+            <input id="nameInput" autocomplete="name" placeholder="Ej: Oshin" />
+          </label>
+          <label>
+            ¿Qué te interesa?
+            <textarea id="msgInput" rows="4" placeholder="Ej: Quiero una suculenta fácil para interior…"></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit">Enviar por WhatsApp</button>
+          <p class="muted small">No guardamos datos. Se abre WhatsApp con el texto listo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">🌿</span>
+        <div>
+          <strong>Suculentas de Oshin</strong>
+          <div class="muted small">Crianza y venta de suculentas · Santa Cruz de la Sierra</div>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como">Cómo comprar</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="footer__copy muted small">
+        © <span id="year"></span> Suculentas de Oshin. Hecho con amor 🌸
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

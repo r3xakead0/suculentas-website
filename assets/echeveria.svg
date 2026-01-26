@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1">
+    <stop offset="0" stop-color="#f5fff8"/>
+    <stop offset="1" stop-color="#fff6fb"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="50%" cy="45%" r="55%">
+    <stop offset="0" stop-color="#b7f2c6"/>
+    <stop offset="1" stop-color="#5fbf88"/>
+  </radialGradient>
+</defs>
+<rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+<g transform="translate(600,420)">
+  <g fill="url(#g1)" stroke="#3d8f63" stroke-width="8" stroke-linejoin="round" opacity="0.98">
+    <path d="M0,-260 C-60,-250 -120,-180 -90,-120 C-60,-60 -20,-70 0,-90 C20,-70 60,-60 90,-120 C120,-180 60,-250 0,-260 Z"/>
+    <path d="M0,-180 C-95,-175 -210,-70 -155,20 C-100,110 -40,75 0,35 C40,75 100,110 155,20 C210,-70 95,-175 0,-180 Z"/>
+    <path d="M0,-90 C-140,-90 -310,45 -230,170 C-150,295 -60,215 0,130 C60,215 150,295 230,170 C310,45 140,-90 0,-90 Z"/>
+    <path d="M0,20 C-170,20 -360,180 -250,330 C-140,480 -55,340 0,250 C55,340 140,480 250,330 C360,180 170,20 0,20 Z"/>
+  </g>
+</g>
+<text x="48" y="92" font-family="Inter,system-ui,Arial" font-size="42" fill="#2f6b4c" opacity="0.9">Echeveria</text>
+</svg>
